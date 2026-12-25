@@ -1,13 +1,6 @@
-# Java Übungen – Praktische Informatik 1
+# java-uebung
 
-Dieses Repository enthält meine **Java-Übungsaufgaben** aus dem Studium
-(Praktische Informatik 1).
+Java exercises from my first semester (Praktische Informatik 1, University of Bremen).
+I used them to learn the basics: classes, objects, inheritance, lists and simple algorithms.
 
-Die Aufgaben wurden im Rahmen der Lehrveranstaltung bearbeitet und dienen
-zur Übung von grundlegenden Konzepten der objektorientierten Programmierung
-in Java.
-
-## Autor
-
-Pratik Kumar  
-Student der Informatik
+My bigger Java project is a small warehouse management system with Spring Boot and PostgreSQL:
